@@ -1,0 +1,97 @@
+.open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:"wdth" 100;
+}
+.yt-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  height: 56px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+}
+.Youtube-logo{
+    width: 100px;
+    margin-right: 40px;
+    height: 46px;
+}
+.search {
+  width: 40%;
+  padding: 7px 15px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  margin-right: 40px;
+}
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; 
+  column-gap: 16px; 
+  row-gap: 40px;
+  margin-top: 45px;
+}
+.video-info-grid {
+  display: grid;
+  grid-template-columns: 50px 1fr; 
+  column-gap: 12px;
+  margin-top: 12px;
+}
+
+.channel-icon {
+  width: 100%; 
+  border-radius: 50%; 
+}
+
+.thumbnail {
+  width: 100%;           
+  aspect-ratio: 16 / 9;  
+  object-fit: cover;     
+  border-radius: 12px;
+  display: block;
+}
+.thumbnail:hover {
+  opacity: 0.9;
+}
+.video-title{
+    font-family: arial;
+    font-size: 20px;
+    display: block;
+}
+.Channel{
+    font-family: open-sans;
+    font-size: 15px;
+    color: #606060;
+}
+.video-dis{
+    font-family: arial;
+    color: #606060;
+    font-size: 12px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.video-preview{
+    margin-top: 20px;
+    margin-left: 20px;
+    display: inline-block;
+    width: 100%;
+    vertical-align: top;
+}
+.about-button{
+   display: inline-block;
+    background-color: #ff0000;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none; 
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background 0.3s ;
+    text-align: center;
+}
